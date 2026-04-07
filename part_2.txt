@@ -1,0 +1,10 @@
+SUGGESTED SCHEMA
+
+Companies (id, name)
+Warehouses (id, company_id, name)
+Products (id, name, sku UNIQUE, price, type)
+Inventory (id, product_id, warehouse_id, quantity)
+Suppliers (id, name, contact_email)
+ProductSuppliers (product_id, supplier_id)
+InventoryLogs (id, product_id, warehouse_id, change, timestamp)
+Bundles (parent_product_id, child_product_id, quantity)
